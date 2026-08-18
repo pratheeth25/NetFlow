@@ -1,0 +1,42 @@
+# Architecture doc
+arch.md
+
+# Environment variables
+.env
+*.env.local
+
+# Java build artifacts
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+*.log
+
+# Maven & Tools
+.mvn/
+tools/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv/
+
+# Docker volumes
+postgres_data/
+
+# IDE & OS
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
